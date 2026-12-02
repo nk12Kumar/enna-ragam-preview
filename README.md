@@ -49,7 +49,7 @@ Open the live link in Chrome or Edge and use the install icon in the address bar
 
 ## Source
 
-The full app — Express 5 API, SQLite library, the Wikipedia data pipeline and the test suite — lives in the private repository `nk12Kumar/enna-ragam`. Setup, API surface and provenance notes are summarised in the hosted app's **About** page.
+The full app — Express 5 API, SQLite library, the Wikipedia data pipeline and the test suite — lives in [`nk12Kumar/enna-ragam`](https://github.com/nk12Kumar/enna-ragam). Setup, API surface and provenance notes are summarised in the hosted app's **About** page.
 
 ## Licences
 
